@@ -24,11 +24,13 @@ When decoding Korean text, Japanese text, or emoji, interpret the decoded bytes 
 
 ## Document utilities
 
-Taskbora also aims to simplify document conversion and PDF workflows. Visit the [website](https://taskbora.com/) for the current tool catalog.
+Use [Merge PDF](https://taskbora.com/merge-pdf/) to arrange documents before combining them, or [DOCX to PDF](https://taskbora.com/docx-to-pdf/) to convert a Word file.
 
 ## Screenshots
 
-Actual screenshots will be added after the live website can be accessed and verified. See [the screenshot instructions](SCREENSHOTS.md) to capture the current site.
+[Desktop and mobile walkthrough](SCREENSHOTS.md) · [English tutorial](guides/base64-en.md) · [한국어 사용법](guides/base64-ko.md)
+
+![Base64 JSON formatting in the verified Taskbora preview](screenshots/json-desktop.jpg)
 
 ## Feedback
 
